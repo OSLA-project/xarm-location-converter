@@ -1,0 +1,15 @@
+[project]
+name = "xarm-location-converter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "genericroboticarm",
+    "jupyter>=1.1.1",
+    "jupyterlab>=4.4.7",
+    "sila2>=0.12.2",
+]
+
+[tool.uv.sources]
+genericroboticarm = { git = "https://gitlab.com/OpenLabAutomation/device-integration/genericroboticarm.git" }
